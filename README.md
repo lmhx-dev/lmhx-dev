@@ -187,3 +187,4 @@ All device trees and tools here are hobby work — flash at your own risk.</sub>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:39d353&height=90&section=footer" width="100%"/>
 
 </div>
+<!-- verify 1796186468 -->
